@@ -1,5 +1,3 @@
-# GitHub_Practice
-My first GitHub repository
 # Vrinda Store – Excel Data Analysis
 
 ## Project Overview
